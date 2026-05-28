@@ -1,7 +1,7 @@
-☕ BeanMind
+# ☕ BeanMind
 An AI-powered manual coffee brewing co-pilot and dynamic recipe generator built for global slow bar enthusiasts. BeanMind eliminates the guesswork from manual extractions by mapping particle consistency across hundreds of manual grinders and generating real-time, multi-phase pouring guides based on sensory feedback loops.
 
-🚀 Key Features
+## 🚀 Key Features
 AI-Guided Multi-Phase Recipes: Generates real-time, step-by-step pouring intervals (Blooming, Sweetness, and Acidity phases) with exact timing and water weight metrics.
 
 Intelligent Grinder Profiling: Automatically triggers safe-zone click recommendations based on relational master database ranges (e.g., Timemore C2S, steel vs. ceramic burrs) to prevent micro-adjustment failure.
@@ -10,8 +10,8 @@ Sensory Evaluation Feedback Loop: Evaluates user-submitted extraction notes (bit
 
 Modern SaaS Analytics Dashboard: Tracks brewing frequency, extraction consistency, and equipment usage distributions on a clean, production-ready UI layout.
 
-🛠️ Tech Stack
-📂 Project Architecture
+## 🛠️ Tech Stack
+### 📂 Project Architecture
 The system utilizes a modular, highly scalable file structure leveraging Next.js Shared Layouts to isolate global navigation elements from independent feature routing:
 
 ```text
@@ -28,7 +28,7 @@ app/
 ├── page.tsx                        # Global production-ready landing page
 ```
 
-🔧 Installation & Local Setup
+## 🔧 Installation & Local Setup
 Follow these steps to run the development server locally on your machine:
 
 Clone the repository:
@@ -61,7 +61,7 @@ npm run dev
 ```
 Open http://localhost:3000 inside your browser to view the running platform.
 
-🎯 Production Engineering Principles Followed
+## 🎯 Production Engineering Principles Followed
 - Zero-Overhead Maintainability: Decoupled input modules ensure that expanding the global database to support thousands of manual grinders requires zero frontend code modifications.
 
 - Asynchronous State Integrity: Form operations are hard-isolated from asynchronous rendering cycles to avoid undefined reference leaks.
